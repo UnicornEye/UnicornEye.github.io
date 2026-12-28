@@ -101,3 +101,8 @@
 html[data-screen-effect='off'] .screen-effects {
   display: none;
 }
+
+:root {
+  --u: min(100vw / 1600, 100dvh / 898); /* one "design pixel" */
+  font-size: calc(var(--u) * 16);
+}

@@ -65,7 +65,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             </div>
 
             {/* Main Square Framing Container */}
-            <div className="border-[20px] border-black border-solid bg-transparent pointer-events-auto h-screen aspect-square flex flex-col justify-end relative overflow-hidden">
+            <div className="border-[1.25rem] border-black border-solid bg-transparent pointer-events-auto h-[calc(var(--u)*898)] aspect-square flex flex-col justify-end relative overflow-hidden">
               
               {/* Embedded LCD Screen Effect Area */}
               <div className="relative flex-grow w-full overflow-hidden bg-zinc-300">

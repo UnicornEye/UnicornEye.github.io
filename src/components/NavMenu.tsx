@@ -27,7 +27,7 @@ export default function NavMenu() {
   };
   return (
     <nav
-      className={`${gameBoyFont.className} absolute top-6 left-[5%] w-[90%] h-1/2 flex flex-col gap-3 p-4 bg-black/25 rounded-lg pointer-events-auto`}
+      className={`${gameBoyFont.className} absolute top-6 left-[5%] w-[90%] h-auto flex flex-col gap-3 p-4 bg-black/25 rounded-lg pointer-events-auto`}
     >
       {PAGES.map((page) => {
         const active = pathname === page.href;
