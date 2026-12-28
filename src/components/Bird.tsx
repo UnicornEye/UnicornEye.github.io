@@ -3,6 +3,16 @@
 import { useState, useEffect, useRef } from 'react';
 import { markBirdShot } from '@/src/components/DuckRoast';
 import { getMasterVolume } from '@/src/components/masterVolume';
+const REF_FPS = 120;     // set to YOUR monitor's refresh rate
+const BASE_WIDTH = 858; // set to the game area's width on your computer
+
+const SPRITES = [
+  ...['s_duck0', 's_duck1', 's_duck2', 's_pigeon'].flatMap((type) =>
+    ['forward', 'backward', 'shot', 'die'].map((pose) => `/${type}${pose}.svg`)
+  ),
+  '/s_score.svg',
+  '/s_scorespecial.svg',
+];
 
 interface Bird {
   id: number;
@@ -39,7 +49,15 @@ export default function BirdGame({ onScoreChange }: BirdGameProps) {
   const [scorePopups, setScorePopups] = useState<ScorePopup[]>([]);
   const [isFlashing, setIsFlashing] = useState(false);
   const [score, setScore] = useState(0);
+  const spritesRef = useRef<HTMLImageElement[]>([]);
 
+  useEffect(() => {
+    spritesRef.current = SPRITES.map((src) => {
+      const img = new window.Image();
+      img.src = src;
+      return img;
+    });
+  }, []);
   const nextIdRef = useRef(0);
   const nextPopupIdRef = useRef(0);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -63,7 +81,7 @@ export default function BirdGame({ onScoreChange }: BirdGameProps) {
 
       const containerWidth = containerRef.current.clientWidth;
       const containerHeight = containerRef.current.clientHeight;
-      const size = Math.floor(Math.random() * 20) + 50;
+      const size = (Math.floor(Math.random() * 20) + 50) * (containerWidth / BASE_WIDTH);
       const dir = Math.random();
 
       setObjects((prev) => {
@@ -100,13 +118,20 @@ export default function BirdGame({ onScoreChange }: BirdGameProps) {
   // 2. Animation & Physics Loop
   useEffect(() => {
     let animationFrameId: number;
+    let last = performance.now();
 
-    const updatePositions = () => {
+    const updatePositions = (now: number) => {
       if (!containerRef.current) return;
 
       const width = containerRef.current.clientWidth;
       const height = containerRef.current.clientHeight;
 
+      // How many of your computer's frames have passed
+      const elapsed = Math.max(0, Math.min(now - last, 100));
+      last = now;
+      const frames = (elapsed / 1000) * REF_FPS;
+      const step = frames * (width / BASE_WIDTH); // also scales with screen size
+      if (!containerRef.current) return;
       setObjects((prevObjects) =>
         prevObjects
           .map((obj) => {
@@ -118,14 +143,14 @@ export default function BirdGame({ onScoreChange }: BirdGameProps) {
               return {
                 ...obj,
                 x: obj.x,
-                y: obj.y + 3,
+                y: obj.y + 3 * step,
               };
             }
 
             return {
               ...obj,
-              x: obj.x + obj.speedX,
-              y: obj.y + obj.speedY,
+              x: obj.x + obj.speedX * step,
+              y: obj.y + obj.speedY * step,
             };
           })
           .filter((obj) => {
@@ -146,8 +171,8 @@ export default function BirdGame({ onScoreChange }: BirdGameProps) {
         prevPopups
           .map((popup) => ({
             ...popup,
-            y: popup.y - 1,
-            opacity: popup.opacity - 0.02,
+            y: popup.y - step,
+            opacity: popup.opacity - 0.02 * frames,
           }))
           .filter((popup) => popup.opacity > 0)
       );
