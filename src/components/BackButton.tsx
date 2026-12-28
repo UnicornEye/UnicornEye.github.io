@@ -71,7 +71,7 @@ export default function BackButton({
       }`}
     >
       <Image
-        src={isHovered ? '/s_backbuttonSelected.svg' : '/s_backbutton.svg'}
+        src={isHovered ? '/s_backbuttonselected.svg' : '/s_backbutton.svg'}
         alt="Back to tent"
         fill
         className="object-contain pointer-events-none"
