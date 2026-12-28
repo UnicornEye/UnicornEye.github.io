@@ -1,26 +1,103 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@custom-variant dark (&:where(.dark, .dark *));
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer utilities {
+  /* Neon glow signature for LCD text */
+  .lcd-glow {
+    text-shadow: 0 0 4px rgba(52, 211, 153, 0.6), 0 0 12px rgba(52, 211, 153, 0.4);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Subtle physical phosphor/glass flicker */
+@keyframes lcd-matrix-flicker {
+  0% { opacity: 0.11; }
+  50% { opacity: 0.14; }
+  100% { opacity: 0.11; }
+}
+
+.animate-matrix-flicker {
+  animation: lcd-matrix-flicker 0.1s infinite steps(2);
+}
+
+.animate-lcd-flicker {
+  animation: lcd-flicker 0.15s infinite;
+}
+/* Base default cursor for the entire container and all children */
+.custom-cursor-area,
+.custom-cursor-area * {
+  cursor: url('/s_cursor.svg') 16 16, crosshair !important;
+}
+
+/* Hovering over links, buttons, or clickable elements */
+.custom-cursor-area a,
+.custom-cursor-area button,
+.custom-cursor-area [role="button"],
+.custom-cursor-area .cursor-pointer,
+.custom-cursor-area a *,
+.custom-cursor-area button * {
+  cursor: url('/s_hand.svg') 16 16, pointer !important;
+}
+
+/* Active click state (mouse button held down) */
+.custom-cursor-area:active,
+.custom-cursor-area *:active {
+  cursor: url('/s_cursorclick.svg') 16 16, pointer !important;
+}
+
+/* Text selection input fields */
+.custom-cursor-area input[type="text"],
+.custom-cursor-area textarea,
+.custom-cursor-area code {
+  cursor: url('/custom-text.svg') 16 16, text !important;
+}
+
+/* --- BIRD TARGET OVERRIDES --- */
+/* Target birds specifically during normal hover AND active press to prevent flickering */
+.custom-cursor-area .bird-target,
+.custom-cursor-area .bird-target *,
+.custom-cursor-area .bird-target:active,
+.custom-cursor-area .bird-target:active * {
+  cursor: url('/s_crosshair.svg') 16 16, crosshair !important;
+}
+
+@keyframes lantern-pulse {
+  0%, 100% { scale: 0.70; opacity: 0.7; }
+  25%      { scale: 0.74; opacity: 0.85; }
+  50%      { scale: 0.78; opacity: 1; }
+  75%      { scale: 0.74; opacity: 0.85; }
+}
+
+.animate-lantern-pulse {
+  animation: lantern-pulse 1.6s step-end infinite;
+}
+
+@keyframes note-float {
+  from { translate: 0 0; opacity: 1; }
+  to   { translate: var(--drift) -80px; opacity: 0; }
+}
+
+@keyframes vinyl-spin {
+  to { rotate: 360deg; }
+}
+
+.animate-vinyl-spin {
+  animation: vinyl-spin 8s linear infinite;
+}
+
+@keyframes nav-pulse {
+  0%, 100% { opacity: 0; }
+  50%      { opacity: 1; }
+}
+
+.animate-nav-pulse {
+  animation: nav-pulse 3s ease-in-out infinite;
+}
+
+html[data-screen-effect='off'] .screen-effects {
+  display: none;
 }

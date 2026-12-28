@@ -1,69 +1,81 @@
-import Image from "next/image";
+import Image from 'next/image';
+import Link from 'next/link';
+import BirdGame from '@/src/components/Bird';
+import Tent from '@/src/components/Tent';
+import DuckRoast from '@/src/components/DuckRoast';
 
-export default function Home() {
+export default function Component() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    // Changed main layout to 'relative' so the background image can pin itself perfectly behind everything
+    <div className="relative flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-zinc-700 w-full h-full">
+      {/* BACKGROUND IMAGES CONTAINER */}
+      <div className="absolute inset-0 w-full h-full z-0 pointer-events-none overflow-hidden">
+      <div className="absolute inset-0 w-full h-full pointer-events-auto">
+        <BirdGame />
+      </div>
+        <div className="absolute inset-0 transform translate-y-2 pointer-events-none">
+          <Image
+            className="dark:invert object-cover pointer-events-none"
+            src="/s_bckg.svg"
+            alt="Background"
+            fill
+            priority
+          />
+          <Image
+            className="object-cover dark:hidden pointer-events-none"
+            src="/s_cactus.svg"
+            alt="cacti"
+            fill
+            priority
+          />
+          <Image
+            className="object-cover hidden dark:block pointer-events-none"
+            src="/s_cactusdark.svg"
+            alt="cacti"
+            fill
+            priority
+          />
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
+        <div className="absolute inset-0 transform translate-y-2 pointer-events-none z-[-1]">
+          <Image
+              className="dark:invert object-cover pointer-events-none"
+              src="/s_hometitle.svg"
+              alt="Background"
+              fill
+              priority
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+          </div>
+        <div className="absolute inset-0 pointer-events-none">
+          <Image
+            className="object-contain hidden dark:block [animation-direction:alternate] opacity-80 transform translate-y-30 scale-[0.70] pointer-events-none"
+            src="/s_fireglow.svg"
+            alt="campfire"
+            fill
+            priority
+          />
+          <Image
+            className="object-contain pointer-events-none"
+            src="/s_campfire.svg"
+            alt="campfire"
+            fill
+            priority
+          />
+          <Image
+            className="object-contain pointer-events-none -translate-x-[5%]"
+            src="/s_man.svg"
+            alt="man"
+            fill
+            priority
+          />
         </div>
-      </main>
+
+      </div>
+      <div className="absolute inset-0 w-full h-full z-30 pointer-events-none">
+        <Tent />
+      </div>
+     <div className="absolute w-55 h-55 -translate-x-[-8%] -translate-y-[-150%] pointer-events-none z-10">
+      <DuckRoast />
+    </div>
     </div>
   );
 }

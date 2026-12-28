@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generator: https://ezgif.com - animated SVG -->
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="12" viewBox="0 0 50 12">
+<style>
+.f{visibility:hidden}
+.f0{animation:f0 0.8s step-end infinite}
+.f1{animation:f1 0.8s step-end infinite}
+.f2{animation:f2 0.8s step-end infinite}
+.f3{animation:f3 0.8s step-end infinite}
+.f4{animation:f4 0.8s step-end infinite}
+.f5{animation:f5 0.8s step-end infinite}
+.f6{animation:f6 0.8s step-end infinite}
+.f7{animation:f7 0.8s step-end infinite}
+@keyframes f0{0%{visibility:hidden}0.0000%{visibility:visible}12.5000%{visibility:hidden}100%{visibility:hidden}}
+@keyframes f1{0%{visibility:hidden}12.5000%{visibility:visible}25.0000%{visibility:hidden}100%{visibility:hidden}}
+@keyframes f2{0%{visibility:hidden}25.0000%{visibility:visible}37.5000%{visibility:hidden}100%{visibility:hidden}}
+@keyframes f3{0%{visibility:hidden}37.5000%{visibility:visible}50.0000%{visibility:hidden}100%{visibility:hidden}}
+@keyframes f4{0%{visibility:hidden}50.0000%{visibility:visible}62.5000%{visibility:hidden}100%{visibility:hidden}}
+@keyframes f5{0%{visibility:hidden}62.5000%{visibility:visible}75.0000%{visibility:hidden}100%{visibility:hidden}}
+@keyframes f6{0%{visibility:hidden}75.0000%{visibility:visible}87.5000%{visibility:hidden}100%{visibility:hidden}}
+@keyframes f7{0%{visibility:hidden}87.5000%{visibility:visible}100.0000%{visibility:hidden}100%{visibility:hidden}}
+</style>
+<g class="f f0">
+<path d="M0,0 L11,0 L11,2 L2,2 L2,4 L9,4 L9,5 L10,5 L10,6 L11,6 L11,10 L10,10 L10,11 L9,11 L9,12 L2,12 L2,11 L1,11 L1,10 L0,10 L0,8 L2,8 L2,9 L3,9 L3,10 L8,10 L8,9 L9,9 L9,7 L8,7 L8,6 L0,6 Z " fill="#FF7F00" transform="translate(0,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#FF7F00" transform="translate(41,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#FF7F00" transform="translate(28,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#FF7F00" transform="translate(15,0)"/>
+</g>
+<g class="f f1">
+<path d="M0,0 L11,0 L11,2 L2,2 L2,4 L9,4 L9,5 L10,5 L10,6 L11,6 L11,10 L10,10 L10,11 L9,11 L9,12 L2,12 L2,11 L1,11 L1,10 L0,10 L0,8 L2,8 L2,9 L3,9 L3,10 L8,10 L8,9 L9,9 L9,7 L8,7 L8,6 L0,6 Z " fill="#4B0082" transform="translate(0,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#4B0082" transform="translate(41,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#4B0082" transform="translate(28,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#4B0082" transform="translate(15,0)"/>
+</g>
+<g class="f f2">
+<path d="M0,0 L11,0 L11,2 L2,2 L2,4 L9,4 L9,5 L10,5 L10,6 L11,6 L11,10 L10,10 L10,11 L9,11 L9,12 L2,12 L2,11 L1,11 L1,10 L0,10 L0,8 L2,8 L2,9 L3,9 L3,10 L8,10 L8,9 L9,9 L9,7 L8,7 L8,6 L0,6 Z " fill="#FFFF00" transform="translate(0,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#FFFF00" transform="translate(41,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#FFFF00" transform="translate(28,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#FFFF00" transform="translate(15,0)"/>
+</g>
+<g class="f f3">
+<path d="M0,0 L11,0 L11,2 L2,2 L2,4 L9,4 L9,5 L10,5 L10,6 L11,6 L11,10 L10,10 L10,11 L9,11 L9,12 L2,12 L2,11 L1,11 L1,10 L0,10 L0,8 L2,8 L2,9 L3,9 L3,10 L8,10 L8,9 L9,9 L9,7 L8,7 L8,6 L0,6 Z " fill="#00FF00" transform="translate(0,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#00FF00" transform="translate(41,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#00FF00" transform="translate(28,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#00FF00" transform="translate(15,0)"/>
+</g>
+<g class="f f4">
+<path d="M0,0 L11,0 L11,2 L2,2 L2,4 L9,4 L9,5 L10,5 L10,6 L11,6 L11,10 L10,10 L10,11 L9,11 L9,12 L2,12 L2,11 L1,11 L1,10 L0,10 L0,8 L2,8 L2,9 L3,9 L3,10 L8,10 L8,9 L9,9 L9,7 L8,7 L8,6 L0,6 Z " fill="#8B00FF" transform="translate(0,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#8B00FF" transform="translate(41,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#8B00FF" transform="translate(28,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#8B00FF" transform="translate(15,0)"/>
+</g>
+<g class="f f5">
+<path d="M0,0 L11,0 L11,2 L2,2 L2,4 L9,4 L9,5 L10,5 L10,6 L11,6 L11,10 L10,10 L10,11 L9,11 L9,12 L2,12 L2,11 L1,11 L1,10 L0,10 L0,8 L2,8 L2,9 L3,9 L3,10 L8,10 L8,9 L9,9 L9,7 L8,7 L8,6 L0,6 Z " fill="#FF0000" transform="translate(0,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#FF0000" transform="translate(41,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#FF0000" transform="translate(28,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#FF0000" transform="translate(15,0)"/>
+</g>
+<g class="f f6">
+<path d="M0,0 L11,0 L11,2 L2,2 L2,4 L9,4 L9,5 L10,5 L10,6 L11,6 L11,10 L10,10 L10,11 L9,11 L9,12 L2,12 L2,11 L1,11 L1,10 L0,10 L0,8 L2,8 L2,9 L3,9 L3,10 L8,10 L8,9 L9,9 L9,7 L8,7 L8,6 L0,6 Z " fill="#0000FF" transform="translate(0,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#0000FF" transform="translate(41,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#0000FF" transform="translate(28,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#0000FF" transform="translate(15,0)"/>
+</g>
+<g class="f f7">
+<path d="M0,0 L11,0 L11,2 L2,2 L2,4 L9,4 L9,5 L10,5 L10,6 L11,6 L11,10 L10,10 L10,11 L9,11 L9,12 L2,12 L2,11 L1,11 L1,10 L0,10 L0,8 L2,8 L2,9 L3,9 L3,10 L8,10 L8,9 L9,9 L9,7 L8,7 L8,6 L0,6 Z " fill="#FFFFFF" transform="translate(0,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#FFFFFF" transform="translate(41,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#FFFFFF" transform="translate(28,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#FFFFFF" transform="translate(15,0)"/>
+</g>
+</svg>

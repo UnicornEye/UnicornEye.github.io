@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generator: https://ezgif.com - animated SVG -->
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="12" viewBox="0 0 48 12">
+<style>
+.f{visibility:hidden}
+.f0{animation:f0 0.2s step-end infinite}
+.f1{animation:f1 0.2s step-end infinite}
+@keyframes f0{0%{visibility:hidden}0.0000%{visibility:visible}50.0000%{visibility:hidden}100%{visibility:hidden}}
+@keyframes f1{0%{visibility:hidden}50.0000%{visibility:visible}100.0000%{visibility:hidden}100%{visibility:hidden}}
+</style>
+<g class="f f0">
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#FFFFFF" transform="translate(39,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#FFFFFF" transform="translate(26,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#FFFFFF" transform="translate(13,0)"/>
+<path d="M0,0 L2,0 L2,10 L4,10 L4,12 L-2,12 L-2,10 L0,10 L0,3 L-2,3 L-2,2 L-1,2 L-1,1 L0,1 Z " fill="#FFFFFF" transform="translate(2,0)"/>
+</g>
+<g class="f f1">
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#FFF200" transform="translate(39,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#FFF200" transform="translate(26,0)"/>
+<path d="M0,0 L7,0 L7,1 L8,1 L8,2 L9,2 L9,10 L8,10 L8,11 L7,11 L7,12 L0,12 L0,11 L-1,11 L-1,10 L-2,10 L-2,2 L-1,2 L-1,1 L0,1 Z M1,2 L1,3 L0,3 L0,9 L1,9 L1,10 L6,10 L6,9 L7,9 L7,3 L6,3 L6,2 Z " fill="#FFF200" transform="translate(13,0)"/>
+<path d="M0,0 L2,0 L2,10 L4,10 L4,12 L-2,12 L-2,10 L0,10 L0,3 L-2,3 L-2,2 L-1,2 L-1,1 L0,1 Z " fill="#FFF200" transform="translate(2,0)"/>
+</g>
+</svg>
